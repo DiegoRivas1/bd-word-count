@@ -27,7 +27,7 @@ class WordCounter {
 
     private:
         void normalize(std::string& word) {
-            // Eliminar puntuación y pasar a minúsculas
+            // EliminaMOS puntuación y pasamos a minúsculas
             word.erase(std::remove_if(word.begin(), word.end(),
                 [](char c){ return !std::isalpha(c); }), word.end());
             std::transform(word.begin(), word.end(),
