@@ -1,0 +1,6 @@
+cmake-build-debug/
+scripts/data/sample_18GB.txt
+scripts/data/sample_10MB.txt
+.venv/
+__pycache__/
+*.pyc
