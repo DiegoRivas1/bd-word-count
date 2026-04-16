@@ -9,7 +9,7 @@ WORDS = [
     "hash", "tabla", "indice", "busqueda", "ordenar", "mezcla"
 ]
 
-TARGET_MB = 0.001 #Genera archivo de 18GB
+TARGET_MB = 18000 #Genera archivo de 18GB
 TARGET_BYTES = TARGET_MB * 1024 * 1024
 OUTPUT_FILE = "data/sample.txt"
 
