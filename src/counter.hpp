@@ -8,7 +8,8 @@
 #include <string>
 #include <unordered_map>
 #include <sstream>
-
+#include <algorithm>
+#include <cctype>
 using FreqMap = std::unordered_map<std::string, uint32_t>;
 
 class WordCounter {
